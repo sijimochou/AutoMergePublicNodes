@@ -1,0 +1,5 @@
+{
+  "name": "AutoMergePublicNodes",
+  "user": "ubuntu",
+  "install": "pip3 install -r requirements.txt"
+}
